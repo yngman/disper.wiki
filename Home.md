@@ -93,7 +93,7 @@ git log --graph --decorate --oneline AUR-master
 git diff debian-master AUR-master
 ~~~
 
-## Identifying New Commits
+## Identifying what's new
 
 What we're interested in is that this,
 
@@ -143,7 +143,7 @@ git log AUR-master -4
 
 Three (3) new commits!
 
-## The Fix
+## The fix
 
 The second one above is the fix,
 
@@ -195,7 +195,7 @@ index 5ffe937..152c2d7 100644
  def get_version():
 ~~~
 
-## Cherry-picking (what we want)
+# Cherry-Picking
 
 Switch to `debian-master` and branch a local version (to not confuse the merge with the upstreams),
 
@@ -232,7 +232,7 @@ rm README.orig
 
 I merged in the nice new section of `README` and sanity checked, then continued with an unchanged commit message.
 
-## Bump the Version
+## Bump the version
 
 Identify where the version is kept,
 
@@ -250,7 +250,7 @@ git add debian/changelog
 
 I copied `0.3.1-3` to a new `0.3.1-4` section and wrote a few words.
 
-## Test Your Fix
+# Committing to the Fix
 
 Does it work?
 
